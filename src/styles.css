@@ -1,0 +1,147 @@
+/* General reset and box sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Modern font style */
+  }
+  
+  /* Dark background for the entire body */
+  body {
+    background-color: #1a1a1a;  /* Dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  
+  /* Main content container with white background */
+  .container {
+    background-color: white;  /* White background for main content */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-width: 600px;
+    width: 100%;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 20px;
+  }
+  
+  /* Expense Tracker title */
+  h1 {
+    font-size: 2.5rem;
+    color: #28a745;
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1.5px;
+    text-align: center;  /* Center the title */
+  }
+  
+  /* Form styling */
+  .expense-form {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  /* Increase space between form elements */
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  input, select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 5px;
+  }
+  
+  input::placeholder {
+    color: #ccc;
+  }
+  
+  /* Button styles */
+  button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  button:hover {
+    background-color: #218838;
+  }
+  
+  /* Summary Section */
+  .summary {
+    margin-top: 40px;
+    text-align: center;  /* Center the entire summary */
+  }
+  
+  .summary h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  
+  .summary p {
+    font-size: 1.2rem;
+    color: #666;
+  }
+  
+  .total-expense {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+    animation: totalChange 0.5s ease;
+  }
+  
+  @keyframes totalChange {
+    from {
+      transform: scale(1.1);
+      color: #28a745;
+    }
+    to {
+      transform: scale(1);
+      color: #333;
+    }
+  }
+  
+  /* Responsive Layout: Mobile-first */
+  @media (max-width: 600px) {
+    .container {
+      padding: 20px;
+    }
+  
+    input, select {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    button {
+      padding: 10px;
+      font-size: 14px;
+    }
+  
+    h1 {
+      font-size: 2rem;
+    }
+  
+    .total-expense {
+      font-size: 1.4rem;
+    }
+  }
+  
